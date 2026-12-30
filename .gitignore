@@ -1,0 +1,6 @@
+# settings, running timers and logs, made while playing
+*.txt
+*.log
+backup-*/
+*.bak*
+*.zip
